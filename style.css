@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 15px;
+  padding: 30px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  text-align: center;
+  transform: perspective(600px) rotateY(5deg);
+  transition: 0.4s;
+}
+
+.box:hover {
+  transform: perspective(600px) rotateY(0deg) scale(1.03);
+}
+
+h2 {
+  color: #fff;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px #00f5ff;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  box-shadow: 0 4px 8px rgba(77, 141, 224, 0.3);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+}
+
+button:nth-child(2) {
+  background: linear-gradient(45deg, #ff4b2b, #ff416c);
+}
+
+#output {
+  color: #fff;
+  margin-top: 20px;
+  font-size: 16px;
+}
